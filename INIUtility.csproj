@@ -32,9 +32,6 @@
         <WarningLevel>4</WarningLevel>
     </PropertyGroup>
     <ItemGroup>
-        <Reference Include="LSPD First Response">
-            <HintPath>..\..\..\Documents\APIs\LSPD First Response.dll</HintPath>
-        </Reference>
         <Reference Include="RagePluginHook">
             <HintPath>..\..\..\Documents\APIs\RagePluginHookSDK.dll</HintPath>
         </Reference>
